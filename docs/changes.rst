@@ -16,6 +16,7 @@ Weblate 2027.1.0
 * Refresh :ref:`support status <activate-support>` shortly after Celery Beat starts to report the deployed version.
 * Improved :ref:`discovery presets <addon-weblate.discovery.discovery>` for source files in nested directories, including components that have no translations yet.
 * Added confirmation before running destructive :ref:`repository maintenance <repository-maintenance>` actions.
+* The C# format check is now enabled automatically for :doc:`.NET resource files </formats/resx>`.
 
 .. rubric:: Security fixes
 
