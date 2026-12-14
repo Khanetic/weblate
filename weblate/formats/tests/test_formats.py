@@ -3297,6 +3297,9 @@ class RESXFormatTest(XMLMixin, BaseFormatTest):
     )
     MONOLINGUAL = True
 
+    def test_check_flags(self) -> None:
+        self.assertIn("c-sharp-format", self.format_class.check_flags)
+
 
 class YAMLFormatTest(BaseFormatTest):
     format_class = YAMLFormat
