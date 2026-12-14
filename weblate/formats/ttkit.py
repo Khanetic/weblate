@@ -2847,6 +2847,7 @@ class RESXFormat(TTKitFormat):
     language_format = "bcp"
     supports_descriptions: bool = True
     supports_flags: bool = True
+    check_flags = ("c-sharp-format",)
     store: RESXFile
 
 
